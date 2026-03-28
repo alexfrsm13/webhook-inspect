@@ -1,0 +1,12 @@
+{
+  "name": "webhook-inspect",
+  "version": "1.0.0",
+  "description": "Aplicação para inspecionar e debugar Webhooks em tempo real.",
+  "private": true,
+  "workspaces": [
+    "api",
+    "web"
+  ],
+  "author": "Alex Fernando",
+  "packageManager": "pnpm@10.33.0"
+}

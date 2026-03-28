@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme inline {
+  --default-font-family: Geist, sans-serif;
+  --font-mono: JetBrains Mono;
+
+  /* ─── Zinc palette — deep black with very subtle warm undertone ─── */
+  --color-zinc-950: #09090b;
+  --color-zinc-900: #111113;
+  --color-zinc-800: #191919;
+  --color-zinc-700: #222225;
+  --color-zinc-600: #2e2e32;
+  --color-zinc-500: #4e4e55;
+  --color-zinc-400: #85858f;
+  --color-zinc-300: #ababb2;
+  --color-zinc-200: #d4d4d9;
+  --color-zinc-100: #ededf0;
+  --color-zinc-50: #fafafb;
+
+  /* ─── Brand — violet accent ─── */
+  --color-brand-600: #6d28d9;
+  --color-brand-500: #7c3aed;
+  --color-brand-400: #8b5cf6;
+  --color-brand-300: #a78bfa;
+
+  /* ─── Semantic status ─── */
+  --color-success: #34d399;
+  --color-warning: #fbbf24;
+  --color-error: #f87171;
+}
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-100 antialiased;
+  }
+
+  /* Custom subtle scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-zinc-700 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-zinc-600;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-zinc-700) transparent;
+  }
+}
