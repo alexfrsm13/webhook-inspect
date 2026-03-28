@@ -1,7 +1,5 @@
 # Webhook Inspect ⚡
 
-![Cover Design Prototype Placeholder](https://via.placeholder.com/1200x400/0f0f11/FFFFFF?text=Webhook+Inspect)
-
 **Webhook Inspect** é a ferramenta definitiva construída para que desenvolvedores parem de blindar códigos no escuro. Intercepte eventos, examine payloads webhook vindo de serviços externos na hora, e gere seus _Tipos Typescript de Backend_ de forma passiva com o poder da Inteligência artificial e Zod Validation Models.
 
 Desenvolvido inteiramente para produtividade severa.
